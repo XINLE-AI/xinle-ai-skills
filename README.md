@@ -24,3 +24,4 @@ Four small `SKILL.md` files for people who do not write code. Written by XINLE A
 - 這四份只有文字說明，沒有會執行的程式。
 - 第一次先用舊資料或虛構資料，對照結果再用在正式的工作。
 - 不要把密碼、金鑰或客戶資料寫進 `SKILL.md`。
+
